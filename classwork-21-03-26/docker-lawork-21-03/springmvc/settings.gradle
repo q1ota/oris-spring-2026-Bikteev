@@ -1,0 +1,3 @@
+rootProject.name = 'docker-lawork-21-03'
+include 'springmvc'
+include 'java-app'
